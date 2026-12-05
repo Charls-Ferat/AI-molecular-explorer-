@@ -1,0 +1,19 @@
+# secrets (this project needs none)
+.env
+*.key
+
+# regenerable data and big files
+data/raw/
+data/processed*/
+checkpoints/*/last.pt
+checkpoints/*/*.tmp
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# private guide
+PERSONAL_GUIDE.md

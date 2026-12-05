@@ -1,0 +1,6 @@
+# Only what Google Colab does NOT already include (Colab ships torch, numpy, pandas, scikit-learn, scipy, matplotlib).
+rdkit>=2023.9
+selfies>=2.1
+pydantic>=2.5
+umap-learn>=0.5.5
+pillow>=10.0
