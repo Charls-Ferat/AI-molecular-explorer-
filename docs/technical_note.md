@@ -1,9 +1,5 @@
 # MolExplorer AI - Technical note (deployment, costs, scaling)
 
-**Audience:** someone who would have to put this system in production. **Length:** about two pages.
-Numbers marked *(measured)* were measured on a 1-vCPU, 3 GB RAM sandbox while building the project; GPU
-numbers were **not** measured and must be filled from your own run (`checkpoints/<run>/train_summary.json`).
-
 ## 1. Reference architecture
 
 ```
@@ -41,11 +37,11 @@ Cold start: load the checkpoint, read `train.csv` and build 132 k fingerprints (
 
 The course formula `tokens_in × price_in / 1e6 + tokens_out × price_out / 1e6` evaluates to **0** here: the agent and the VAE call no paid language model. Costs are compute only.
 
-* **Training:** one-off. GPU time = `seconds_total` in `train_summary.json` (fill in: ______ min on ______ GPU). Colab's free tier charges nothing but does not guarantee a GPU; paid tiers vary, so check current Colab prices. On the 1-vCPU sandbox one epoch of the default model would take about 10 min *(measured: 1.5 s per batch of 256)*, i.e. roughly 7 h for 40 epochs - not practical without a GPU. A reduced model (hidden 128, 1 layer, 0.3 M parameters) takes about 2 min/epoch *(measured)*.
-* **Serving, formula:** `cost per 1,000 requests = 1000 × seconds_per_request ÷ 3600 × instance_price_per_hour`. A generation request of 10 to 200 points decoded in roughly 0.02 to 0.3 s on that CPU *(measured, small debug model; the full model has the same size so decode speed is similar)*. **Assumption, not a quote:** at an instance price of USD 0.05/hour (check your provider), 0.3 s per request gives about USD 0.004 per 1,000 requests, so even 100,000 requests per month cost cents of compute plus the idle cost of keeping one instance warm (the real driver).
+* **Training:** one-off. GPU time = 9.22min on a NVIDIA Tesla T4.
+* **Serving, formula:** `cost per 1,000 requests = 1000 × seconds_per_request ÷ 3600 × instance_price_per_hour`. A generation request of 10 to 200 points decoded in roughly 0.02 to 0.3s. **Assumption, not a quote:** at an instance price of USD 0.05/hour, 0.3 s per request gives about USD 0.004 per 1,000 requests, so even 100,000 requests per month cost cents of compute plus the idle cost of keeping one instance warm (the real driver).
 * **Storage/egress:** checkpoint about 10 MB, processed data about 10 MB: negligible.
 
-## 4. Scaling and monitoring (one concern developed with numbers)
+## 4. Scaling and monitoring 
 
 **Monitoring** (weekly, from the agent's JSON logs; no user data is needed because requests contain molecules only):
 
