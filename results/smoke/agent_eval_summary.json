@@ -11,8 +11,8 @@
   "out_of_scope_refusal_rate": 1.0,
   "adversarial_handled_rate": 1.0,
   "mean_generated_molecule_validity": 1.0,
-  "latency_median_s": 0.0008,
-  "latency_p95_s": 0.03341499999999999,
-  "latency_max_s": 0.0404,
+  "latency_median_s": 0.00035,
+  "latency_p95_s": 0.035649999999999994,
+  "latency_max_s": 0.043,
   "failures": []
 }
