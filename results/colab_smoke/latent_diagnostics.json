@@ -1,0 +1,29 @@
+{
+  "n_test_molecules": 400,
+  "reconstruction_exact_match": 0.0,
+  "reconstruction_valid": 1.0,
+  "active_units": 23,
+  "latent_dim": 64,
+  "kl_total_nats": 4.349458694458008,
+  "mu_norm_mean": 2.6952943801879883,
+  "prior_norm_expected": 8.0,
+  "property_r2_linear_probe": {
+    "mw": 0.22783593471942964,
+    "logp": 0.5301142334268423,
+    "hbd": 0.4118422588601627,
+    "hba": 0.6646115184565116,
+    "tpsa": 0.7273666654981227,
+    "heavy_atoms": 0.14659354362880395
+  },
+  "property_r2_shuffled_control": {
+    "mw": 0.009780779476312618,
+    "logp": 0.01201414541594048,
+    "hbd": 0.0019103366579994452,
+    "hba": -0.024124775430853562,
+    "tpsa": -0.03217917480922572,
+    "heavy_atoms": 0.014818866851883938
+  },
+  "spearman_latent_distance_vs_tanimoto_similarity": -0.256017575669913,
+  "mean_tanimoto_latent_nearest_neighbor": 0.15881012073216258,
+  "mean_tanimoto_random_pair": 0.08038441372178225
+}
