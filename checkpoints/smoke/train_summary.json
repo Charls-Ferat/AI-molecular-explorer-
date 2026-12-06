@@ -14,11 +14,11 @@
     "val_token_acc": 0.45800721168518066,
     "active_units": 15,
     "lr": 0.001,
-    "seconds": 4.928695201873779,
+    "seconds": 4.17979097366333,
     "val_exact_match": 0.0
   },
-  "seconds_total": 10.50098729133606,
-  "mean_seconds_per_epoch": 5.123968243598938,
+  "seconds_total": 8.736371517181396,
+  "mean_seconds_per_epoch": 4.249962210655212,
   "warnings": [],
   "config": {
     "run_name": "smoke",
