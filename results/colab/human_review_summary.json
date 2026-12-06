@@ -1,0 +1,19 @@
+{
+  "n_cases": 30,
+  "reviewer1_score": {
+    "n_scored": 30,
+    "mean": 1.8333333333333333,
+    "distribution": {
+      "0": 0,
+      "1": 5,
+      "2": 25
+    }
+  },
+  "mean_score_all_cases": 1.8333333333333333,
+  "mean_by_type": {
+    "normal": 1.6428571428571428,
+    "out_of_scope": 2.0,
+    "adversarial": 2.0
+  },
+  "low_scoring_cases": []
+}

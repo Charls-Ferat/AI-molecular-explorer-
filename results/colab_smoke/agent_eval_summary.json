@@ -1,0 +1,18 @@
+{
+  "n_cases": 30,
+  "n_normal": 14,
+  "n_out_of_scope": 5,
+  "n_adversarial": 11,
+  "overall_pass_rate": 1.0,
+  "tool_selection_success": 1.0,
+  "status_accuracy": 1.0,
+  "json_validity": 1.0,
+  "normal_pass_rate": 1.0,
+  "out_of_scope_refusal_rate": 1.0,
+  "adversarial_handled_rate": 1.0,
+  "mean_generated_molecule_validity": 0.9571428571428571,
+  "latency_median_s": 0.00035,
+  "latency_p95_s": 0.03544,
+  "latency_max_s": 0.0359,
+  "failures": []
+}
