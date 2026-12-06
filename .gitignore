@@ -17,3 +17,4 @@ __pycache__/
 
 # private guide
 PERSONAL_GUIDE.md
+venv/
